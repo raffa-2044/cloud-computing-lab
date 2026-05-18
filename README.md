@@ -1,2 +1,2 @@
 # cloud-computing-lab
-ode.js Docker lab
+Node.js Docker lab
